@@ -24,7 +24,7 @@
 - git & github
 
 
-# Titanic EDA Project 01
+# Titanic EDA Project 
 
 Titanic jahajatil 891 lokancha data gheun kon vachla, ka vachla he shodhla.
 
