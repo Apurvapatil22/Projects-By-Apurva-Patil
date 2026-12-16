@@ -22,3 +22,21 @@
 - C Programming
 - Python Basics
 - git & github
+
+
+# Titanic EDA Project 01
+
+Titanic jahajatil 891 lokancha data gheun kon vachla, ka vachla he shodhla.
+
+## My 3 Findings:
+1. Female 74% survived, Male 18% survived
+2. 1st Class 62% survived, 3rd Class 24% survived
+3. Child 59% survived, Old 22% survived
+
+## Tools Used:
+Python, Pandas, Seaborn, Matplotlib, Google Colab
+
+## What I Did:
+- Data Cleaning: Age, Embarked filled, Deck dropped
+- Groupby: By Sex, Class, Age Group
+- Graphs for Survival Comparison
