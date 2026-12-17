@@ -40,3 +40,30 @@ Python, Pandas, Seaborn, Matplotlib, Google Colab
 - Data Cleaning: Age, Embarked filled, Deck dropped
 - Groupby: By Sex, Class, Age Group
 - Graphs for Survival Comparison
+
+
+# Projects By Apurva Patil
+
+Hi, I am Apurva Patil. This repo has my Python Data Analysis Internship Projects.
+
+## Tools Used
+Python, Pandas, Matplotlib, Seaborn, Google Colab
+
+## Project 01 - Titanic Data Cleaning & EDA
+File: Apurva_Titanic_Project_01.ipynb
+- Cleaned Titanic dataset - handled missing values in Age, Embarked, Deck
+- Used groupby to find survival rate by Sex, Pclass and Age
+- Made graphs - Survival by Sex, Age Distribution, Fare vs Survival
+
+Key Finding: Females and 1st Class passengers had higher survival rate.
+
+## Project 02 - Data Visualization with Matplotlib & Seaborn
+File: Apurva_Projects_02.ipynb
+- Used Tips dataset from Seaborn (244 rows)
+- Created 4 charts in one figure:
+1. Histogram - Distribution of Total Bill
+2. Box Plot - Tips by Day
+3. Scatter Plot - Total Bill vs Tip
+4. Correlation Heatmap
+
+Key Finding: Most bills are 10-25 dollars. Bigger bill = Bigger tip. Correlation 0.68.
